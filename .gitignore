@@ -1,0 +1,12 @@
+# Visual Studio temporary files
+.vs/
+*.suo
+*.user
+*.cache
+
+# Build output
+bin/
+obj/
+
+# Debug files
+*.pdb
