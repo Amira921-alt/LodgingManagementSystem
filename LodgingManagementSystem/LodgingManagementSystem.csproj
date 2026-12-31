@@ -67,12 +67,14 @@
     </Reference>
   </ItemGroup>
   <ItemGroup>
+    <Content Include="CSS\Site.css" />
     <Content Include="Global.asax" />
     <Content Include="GuestArrival\ArrivalRecords.aspx" />
     <Content Include="GuestArrival\CheckInDetails.aspx" />
     <Content Include="GuestArrival\Dashboard.aspx" />
     <Content Include="GuestArrival\GuestArrival.aspx" />
     <Content Include="Login.aspx" />
+    <Content Include="RoomReservation\RoomReservation.aspx" />
     <Content Include="Web.config" />
   </ItemGroup>
   <ItemGroup>
@@ -81,37 +83,50 @@
     </Compile>
     <Compile Include="GuestArrival\ArrivalRecords.aspx.cs">
       <DependentUpon>ArrivalRecords.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
     </Compile>
     <Compile Include="GuestArrival\ArrivalRecords.aspx.designer.cs">
       <DependentUpon>ArrivalRecords.aspx</DependentUpon>
     </Compile>
     <Compile Include="GuestArrival\CheckInDetails.aspx.cs">
       <DependentUpon>CheckInDetails.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
     </Compile>
     <Compile Include="GuestArrival\CheckInDetails.aspx.designer.cs">
       <DependentUpon>CheckInDetails.aspx</DependentUpon>
     </Compile>
     <Compile Include="GuestArrival\Dashboard.aspx.cs">
       <DependentUpon>Dashboard.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
     </Compile>
     <Compile Include="GuestArrival\Dashboard.aspx.designer.cs">
       <DependentUpon>Dashboard.aspx</DependentUpon>
     </Compile>
     <Compile Include="GuestArrival\GuestArrival.aspx.cs">
       <DependentUpon>GuestArrival.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
     </Compile>
     <Compile Include="GuestArrival\GuestArrival.aspx.designer.cs">
       <DependentUpon>GuestArrival.aspx</DependentUpon>
     </Compile>
     <Compile Include="Login.aspx.cs">
       <DependentUpon>Login.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
     </Compile>
     <Compile Include="Login.aspx.designer.cs">
       <DependentUpon>Login.aspx</DependentUpon>
     </Compile>
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="RoomReservation\RoomReservation.aspx.cs">
+      <DependentUpon>RoomReservation.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="RoomReservation\RoomReservation.aspx.designer.cs">
+      <DependentUpon>RoomReservation.aspx</DependentUpon>
+    </Compile>
     <Compile Include="Site.Master.cs">
       <DependentUpon>Site.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
     </Compile>
     <Compile Include="Site.Master.designer.cs">
       <DependentUpon>Site.Master</DependentUpon>
@@ -129,7 +144,6 @@
   </ItemGroup>
   <ItemGroup>
     <Folder Include="App_Data\" />
-    <Folder Include="CSS\" />
     <Folder Include="Images\" />
     <Folder Include="Models\" />
     <Folder Include="Scripts\" />
