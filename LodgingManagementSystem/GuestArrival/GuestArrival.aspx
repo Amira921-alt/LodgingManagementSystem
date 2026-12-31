@@ -1,4 +1,4 @@
-﻿<%@ Page Language="C#" AutoEventWireup="true" CodeBehind="GuestArrival.aspx.cs" Inherits="LodgingManagementSystem.GuestArrival" %>
+﻿<%@ Page Language="C#" AutoEventWireup="true" CodeBehind="GuestArrival.aspx.cs" Inherits="LodgingManagementSystem.GuestArrival.GuestArrivalPage" %>
 
 <!DOCTYPE html>
 

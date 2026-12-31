@@ -1,0 +1,340 @@
+﻿/* Theme Colours */
+:root {
+    --sage-green: #A8B5A0;
+    --warm-cream: #F5F0E6;
+    --champagne-gold: #D5BD91;
+    --pure-white: #FFFFFF;
+    --muted-olive: #788574;
+    --warm-taupe: #8A8176;
+    --dark-text: #26332B;
+}
+
+/* General */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--warm-cream);
+    color: var(--dark-text);
+    font-size: 15px;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 260px;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: var(--sage-green) !important;
+    display: flex;
+    flex-direction: column;
+    padding: 20px 15px;
+    overflow-y: auto;
+}
+
+/* System Logo */
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 5px 25px;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.15);
+}
+
+    .brand i {
+        background-color: var(--dark-text);
+        color: var(--pure-white);
+        width: 45px;
+        height: 45px;
+        border-radius: 12px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 22px;
+    }
+
+    .brand strong {
+        font-size: 15px;
+        font-weight: 700;
+        line-height: 1.3;
+    }
+
+    .brand small {
+        display: block;
+        margin-top: 5px;
+        font-size: 13px;
+        color: #50594D;
+    }
+
+/* Navigation Menu */
+.sidebar nav {
+    margin-top: 25px;
+}
+
+    .sidebar nav h2 {
+        font-size: 14px;
+        font-weight: 600;
+        margin-left: 10px;
+        margin-bottom: 18px;
+    }
+
+    .sidebar nav a {
+        display: flex;
+        align-items: center;
+        text-decoration: none;
+        color: var(--dark-text);
+        padding: 14px 12px;
+        margin-bottom: 6px;
+        border-radius: 9px;
+        font-size: 15px;
+        gap: 12px;
+        transition: 0.2s;
+    }
+
+        .sidebar nav a i {
+            font-size: 18px;
+        }
+
+        .sidebar nav a[href]:hover {
+            background-color: rgba(255, 255, 255, 0.3);
+        }
+
+        /* Active Menu */
+        .sidebar nav a[aria-current="page"] {
+            background-color: var(--muted-olive);
+            color: var(--pure-white);
+            font-weight: 500;
+        }
+
+            .sidebar nav a[aria-current="page"]::after {
+                content: "›";
+                margin-left: auto;
+                font-size: 20px;
+            }
+
+        .sidebar nav a[aria-disabled="true"] {
+            cursor: default;
+        }
+
+/* Front Desk */
+.desk {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: auto;
+    margin-bottom: 15px;
+    padding: 12px;
+    background-color: rgba(255, 255, 255, 0.25);
+    border-radius: 12px;
+}
+
+    .desk i {
+        width: 38px;
+        height: 38px;
+        background-color: #E7EBE2;
+        border-radius: 9px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 18px;
+    }
+
+    .desk strong {
+        font-size: 14px;
+        font-weight: 600;
+    }
+
+    .desk small {
+        display: block;
+        font-size: 13px;
+    }
+
+/* Logout */
+.logout {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 15px 10px;
+    border-top: 1px solid rgba(0, 0, 0, 0.15);
+    color: var(--dark-text);
+    text-decoration: none;
+    font-size: 15px;
+}
+
+    .logout i {
+        font-size: 19px;
+    }
+
+    .logout:hover {
+        color: #8B4040;
+    }
+
+/* Main Workspace */
+.workspace {
+    margin-left: 260px;
+    min-height: 100vh;
+}
+
+/* Header */
+.topbar {
+    background-color: var(--pure-white);
+    display: flex;
+    align-items: center;
+    padding: 18px 35px;
+    gap: 25px;
+    border-bottom: 1px solid #E5E5E5;
+}
+
+    .topbar h1 {
+        margin: 0;
+        font-size: 24px;
+        font-weight: 700;
+        color: #495644;
+    }
+
+    .topbar small {
+        display: block;
+        font-size: 14px;
+        color: #635D55;
+        margin-top: 3px;
+    }
+
+/* Current Date */
+.today {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #635D55;
+    font-size: 14px;
+}
+
+    .today i {
+        font-size: 17px;
+    }
+
+/* Notification */
+.topbar .bi-bell {
+    font-size: 19px;
+    color: var(--dark-text);
+}
+
+/* Admin Profile */
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding-left: 25px;
+    border-left: 1px solid #DDDDDD;
+}
+
+    .profile i {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 42px;
+        height: 42px;
+        background-color: #EDF0E9;
+        border-radius: 50%;
+        font-size: 20px;
+    }
+
+    .profile strong {
+        font-size: 15px;
+        font-weight: 600;
+    }
+
+    .profile small {
+        font-size: 13px;
+        margin-top: 0;
+    }
+
+/* Page Content */
+.page-content {
+    padding: 35px;
+}
+
+    .page-content h2 {
+        font-size: 30px;
+        font-weight: 700;
+        margin-bottom: 8px;
+        color: var(--dark-text);
+    }
+
+    .page-content p {
+        font-size: 15px;
+        color: #635D55;
+    }
+
+/* Shared Gold Button */
+.btn-gold {
+    background-color: var(--champagne-gold);
+    color: var(--dark-text);
+    border: none;
+    border-radius: 10px;
+    padding: 12px 20px;
+    font-size: 15px;
+    font-weight: 500;
+    transition: 0.2s;
+}
+
+    .btn-gold:hover {
+        background-color: #C5AB7D;
+        color: var(--dark-text);
+    }
+
+/* Responsive Layout */
+@media (max-width: 1199px) {
+    .today {
+        display: none;
+    }
+}
+
+@media (max-width: 991px) {
+    .sidebar {
+        --bs-offcanvas-width: 260px;
+    }
+
+    .workspace {
+        margin-left: 0;
+    }
+
+    .topbar {
+        padding: 15px;
+        gap: 12px;
+    }
+
+        .topbar h1 {
+            font-size: 20px;
+        }
+
+    .page-content {
+        padding: 20px;
+    }
+
+        .page-content h2 {
+            font-size: 24px;
+        }
+
+    .profile {
+        padding-left: 12px;
+    }
+}
+
+@media (max-width: 576px) {
+    .topbar h1 {
+        font-size: 17px;
+    }
+
+    .topbar small {
+        font-size: 12px;
+    }
+
+    .page-content h2 {
+        font-size: 22px;
+    }
+
+    .page-content p {
+        font-size: 14px;
+    }
+}

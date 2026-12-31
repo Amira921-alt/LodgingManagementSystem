@@ -7,7 +7,7 @@ using System.Web.UI.WebControls;
 
 namespace LodgingManagementSystem
 {
-    public partial class GuestArrival : System.Web.UI.Page
+    public partial class GuestArrivalGuestArrivalPageage : System.Web.UI.Page
     {
         protected void Page_Load(object sender, EventArgs e)
         {
